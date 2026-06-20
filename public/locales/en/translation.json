@@ -1,0 +1,106 @@
+{
+  "DASHBOARD": {
+    "title": "Today",
+    "mainChart": {
+      "title": "Transactions by Hour",
+      "subtitle": "Transactions by Hour",
+      "totalLabel": "Total Today"
+    },
+    "components": {
+      "mainChart": {
+        "title": "Gross Volume"
+      },
+      "sideStats": {},
+      "miniCard": {
+        "item": {
+          "previousPeriod": "previous period",
+          "previousPeriodComparison": "vs previous period"
+        },
+        "reportsOverview": {
+          "title": "Your Overview",
+          "date": "Date Range",
+          "action": "Actions",
+          "modal": {
+            "title": "Add Charts",
+            "buttonCancel": "Cancel",
+            "buttonApply": "Apply"
+          },
+          "bottomSection": {
+            "paymentFailuresCard": {
+              "title": "Payment Failures",
+              "empty": "No data available"
+            },
+            "topCustomersCard": {
+              "title": "Top Customers by Amount Spent",
+              "info": "All periods"
+            }
+          }
+        }
+      }
+    }
+  },
+  "TRANSACTIONS": {
+    "form": {
+      "titleModification": "Edit Transaction",
+      "titleCreation": "New Transaction",
+      "fields": {
+        "name": {
+          "label": "Customer Name",
+          "placeholder": "Customer Name"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Customer Email"
+        },
+        "amount": {
+          "label": "Amount (FCFA)",
+          "placeholder": "Transaction Amount"
+        }
+      },
+      "buttons": {
+        "cancel": "Cancel",
+        "update": "Update",
+        "add": "Add"
+      }
+    },
+    "table": {
+      "headers": {
+        "client": "Customers",
+        "email": "Email",
+        "amount": "Amount (FCFA)",
+        "paymentMethod": "Payment Method",
+        "status": "Status",
+        "date": "Date",
+        "actions": "Actions"
+      }
+    }
+  },
+  "BALANCE_SUMMARY": {
+    "header": {
+      "title": "Balances",
+      "button": "Manage Transfers"
+    },
+    "summary": {
+      "title": "Balance Summary",
+      "paymentType": "Payment Type",
+      "amount": "Amount"
+    },
+    "activity": {
+      "title": "Recent Activity",
+      "buttonTransfers": "Transfers",
+      "buttonAllActivities": "All Activities",
+      "empty": "No transfers found"
+    },
+    "rightSidebar": {
+      "title": "Reports",
+      "items": {
+        "balanceSummary": {
+          "title": "Balance Summary"
+        },
+        "transfersReconciliation": {
+          "title": "Transfer Reconciliation"
+        }
+      }
+    }
+  }
+}

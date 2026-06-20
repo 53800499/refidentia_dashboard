@@ -1,0 +1,106 @@
+{
+  "DASHBOARD": {
+    "title": "Aujourd'hui",
+    "mainChart": {
+      "title": "Transactions par heure",
+      "subtitle": "Transactions par heure",
+      "totalLabel": "Total aujourd'hui"
+    },
+    "components": {
+      "mainChart": {
+        "title": "Volume brut"
+      },
+      "sideStats": {},
+      "miniCard": {
+        "item": {
+          "previousPeriod": "période précédente",
+          "previousPeriodComparison": "vs période précédente"
+        },
+        "reportsOverview": {
+          "title": "Votre aperçu",
+          "date": "Plage de dates",
+          "action": "Actions",
+          "modal": {
+            "title": "Ajouter des Graphes",
+            "buttonCancel": "Annuler",
+            "buttonApply": "Appliquer"
+          },
+          "bottomSection": {
+            "paymentFailuresCard": {
+              "title": "Échecs de paiement",
+              "empty": "Aucune donnée"
+            },
+            "topCustomersCard": {
+              "title": "Meilleurs clients par montant dépensé",
+              "info": "Toutes les périodes"
+            }
+          }
+        }
+      }
+    }
+  },
+  "TRANSACTIONS": {
+    "form": {
+      "titleModification": "Modifier la transaction",
+      "titleCreation": "Nouvelle transaction",
+      "fields": {
+        "name": {
+          "label": "Nom du client",
+          "placeholder": "Nom du client"
+        },
+        "email": {
+          "label": "Email",
+          "placeholder": "Email du client"
+        },
+        "amount": {
+          "label": "Montant (FCFA)",
+          "placeholder": "Montant de la transaction"
+        }
+      },
+      "buttons": {
+        "cancel": "Annuler",
+        "update": "Mettre à jour",
+        "add": "Ajouter"
+      }
+    },
+    "table": {
+      "headers": {
+        "client": "Clients",
+        "email": "Email",
+        "amount": "Montant (FCFA)",
+        "paymentMethod": "Méthode de paiement",
+        "status": "Statut",
+        "date": "Date",
+        "actions": "Actions"
+      }
+    }
+  },
+  "BALANCE_SUMMARY": {
+    "header": {
+      "title": "Soldes",
+      "button": "Gérer les virements"
+    },
+    "summary": {
+      "title": "Récapitulatif du solde",
+      "paymentType": "Type de paiement",
+      "amount": "Montant"
+    },
+    "activity": {
+      "title": "Activité récente",
+      "buttonTransfers": "Virements",
+      "buttonAllActivities": "Toutes les activités",
+      "empty": "Aucun virement n’a été trouvé"
+    },
+    "rightSidebar": {
+      "title": "Rapports",
+      "items": {
+        "balanceSummary": {
+          "title": "Récapitulatif du solde"
+        },
+        "transfersReconciliation": {
+          "title": "Rapprochement des virements"
+        }
+      }
+    }
+  }
+}
